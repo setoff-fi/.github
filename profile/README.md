@@ -26,6 +26,8 @@ those few payments are exactly what the notes add up to, without seeing a single
 git clone https://github.com/setoff-fi/setoff && cd setoff && npm ci && cd ops && npm run judge
 ```
 
+**Live app: [setoff-fi.github.io/setoff](https://setoff-fi.github.io/setoff/)** — verify a STARK proof in your browser.
+
 Start with the [judge's page](https://github.com/setoff-fi/setoff/blob/main/JUDGES.md) ·
 [README](https://github.com/setoff-fi/setoff#readme) ·
 [security derivation](https://github.com/setoff-fi/setoff/blob/main/docs/SECURITY.md) ·
